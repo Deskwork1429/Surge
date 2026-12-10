@@ -5,15 +5,15 @@
 
 [Script]
 
-PChome Cookie Multi = type=http-request,pattern=^https:\/\/ecapi\.pchome\.com\.tw\/fsapi\/marketing\/signingift\/v1\/(activity|signin)(\?|$),script-path=https://raw.githubusercontent.com/<你的帳號>/<你的repo>/main/pchome_cookie_multi.js,requires-body=false,timeout=5,debug=false
+PChome Cookie Multi = type=http-request,pattern=^https:\/\/ecapi\.pchome\.com\.tw\/fsapi\/marketing\/signingift\/v1\/(activity|signin)(\?|$),script-path=https://raw.githubusercontent.com/Deskwork1429/Surge/main/JS/pchome_cookie_multi.js,requires-body=false,timeout=5,debug=false
 
-PChome Signin Multi = type=cron,cronexp="{{{Cron}}}",script-path=https://raw.githubusercontent.com/<你的帳號>/<你的repo>/main/pchome_signin_multi.js,timeout=30,wake-system=true,debug=false
+PChome Signin Multi = type=cron,cronexp="{{{Cron}}}",script-path=https://raw.githubusercontent.com/Deskwork1429/Surge/main/JS/pchome_signin_multi.js,timeout=30,wake-system=true,debug=false
 
-PChome Signin Multi Manual = type=generic,script-path=https://raw.githubusercontent.com/<你的帳號>/<你的repo>/main/pchome_signin_multi.js,timeout=30,debug=false
+PChome Signin Multi Manual = type=generic,script-path=https://raw.githubusercontent.com/Deskwork1429/Surge/main/JS/pchome_signin_multi.js,timeout=30,debug=false
 
-PChome Seed Multi = type=generic,script-path=https://raw.githubusercontent.com/<你的帳號>/<你的repo>/main/pchome_seed_multi.js,timeout=30,debug=false
+PChome Seed Multi = type=generic,script-path=https://raw.githubusercontent.com/Deskwork1429/Surge/main/JS/pchome_seed_multi.js,timeout=30,debug=false
 
-PChome Export Multi = type=generic,script-path=https://raw.githubusercontent.com/<你的帳號>/<你的repo>/main/pchome_export_multi.js,timeout=30,debug=false
+PChome Export Multi = type=generic,script-path=https://raw.githubusercontent.com/Deskwork1429/Surge/main/JS/pchome_export_multi.js,timeout=30,debug=false
 
 [MITM]
 
