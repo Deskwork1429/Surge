@@ -13,14 +13,14 @@
  *   如果你的兩個帳號 cookie 有很多共同值（例如共用裝置 cookie），
  *   而這個判斷誤判，請告訴我 cookie 名稱，我再改成用特定 cookie 當 ID。
  *
- * 設定：MAX_ACCOUNTS 目前設為 3（配合使用者現有帳號數），改這裡就好。
+ * 設定：MAX_ACCOUNTS 目前設為 4（配合使用者現有帳號數），改這裡就好。
  * 擷取方式不變：每個帳號都要在 PChome App 裡開一次簽到頁 / 手動簽到一次，
  * 依序切換帳號、依序擷取即可。
  */
 
 const ACCOUNTS = 'pchome.signin.accounts.v3';
 const LEGACY_SESSION = 'pchome.signin.session.v2';
-const MAX_ACCOUNTS = 3;
+const MAX_ACCOUNTS = 4;
 
 function read(k) { try { return JSON.parse($persistentStore.read(k) || 'null'); } catch (_) { return null; } }
 

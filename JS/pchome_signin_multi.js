@@ -6,7 +6,7 @@
  * - 首次執行會把舊版單帳號 pchome.signin.session.v2 遷移為「帳號1」
  *
  * 設定（改這裡就好）：
- *   MAX_ACCOUNTS: 最多帳號數，目前設為 3（配合使用者現有帳號數）
+ *   MAX_ACCOUNTS: 最多帳號數，目前設為 4（配合使用者現有帳號數）
  *   ACCOUNT_DELAY_MS: 帳號之間間隔，預設 2000ms
  */
 
@@ -18,7 +18,7 @@ const STATE_PREFIX = 'pchome.signin.state.v3.';
 const PLAN_PREFIX = 'pchome.signin.plan.v3.';
 const RESULT = 'pchome.signin.last_result.v3';
 
-const MAX_ACCOUNTS = 3;
+const MAX_ACCOUNTS = 4;
 const ACCOUNT_DELAY_MS = 2000;
 
 const DAY = 86400000;

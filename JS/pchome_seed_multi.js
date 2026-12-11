@@ -17,18 +17,19 @@
  * 判斷邏輯和擷取腳本相同：
  *   cookie 完全相同 → 更新該帳號
  *   一半以上 cookie 值相同 → 視為同一帳號輪換更新
- *   都不符合 → 新增帳號（上限 MAX_ACCOUNTS，目前 3 個）
+ *   都不符合 → 新增帳號（上限 MAX_ACCOUNTS，目前 4 個）
  */
 
 const ACCOUNTS = 'pchome.signin.accounts.v3';
 const LEGACY_SESSION = 'pchome.signin.session.v2';
-const MAX_ACCOUNTS = 3;
+const MAX_ACCOUNTS = 4;
 
 // ===== 在這裡填，填完跑一次就好 =====
 const SEED_ACCOUNTS = [
   { label: '帳號1', cookie: '', ua: '' },
   { label: '帳號2', cookie: '', ua: '' },
   // { label: '帳號3', cookie: '', ua: '' },
+  // { label: '帳號4', cookie: '', ua: '' },
 ];
 // ===== 填到這裡為止 =====
 
